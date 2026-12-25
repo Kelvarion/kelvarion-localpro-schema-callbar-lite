@@ -4,9 +4,7 @@ LocalBusiness structured data and a tap-to-call button for phones, set up on one
 
 A free WordPress plugin by [Kelvarion Works](https://kelvarionworks.com/plugins/). GPLv2 or later.
 
-> **Built with AI assistance.** This plugin was written with the help of an AI model (Claude, by
-> Anthropic) and then tested on real WordPress sites by its maker. Read the code before you use it on a
-> site that matters, as you would with any plugin.
+> Read the code before you use it on a site that matters, as you would with any plugin.
 
 ## Install
 
