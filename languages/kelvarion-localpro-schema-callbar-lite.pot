@@ -1,0 +1,238 @@
+# Copyright (C) 2026 Kelvarion Works
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: LocalPro Click-to-Call Bar & LocalBusiness Schema 1.0.1\n"
+"Report-Msgid-Bugs-To: kelvariondev@gmail.com\n"
+"X-Domain: kelvarion-localpro-schema-callbar-lite\n"
+
+#. Plugin Name of the plugin
+#: kelvarion-localpro-schema-callbar-lite.php:3
+msgid "LocalPro Click-to-Call Bar & LocalBusiness Schema"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: kelvarion-localpro-schema-callbar-lite.php:4
+msgid "https://kelvarionworks.com/plugins/"
+msgstr ""
+
+#. Description of the plugin
+#: kelvarion-localpro-schema-callbar-lite.php:5
+msgid "Adds LocalBusiness structured data and a tap-to-call button for phones. For trades and other local businesses."
+msgstr ""
+
+#. Author of the plugin
+#: kelvarion-localpro-schema-callbar-lite.php:9
+msgid "Kelvarion Works"
+msgstr ""
+
+#. Author URI of the plugin
+#: kelvarion-localpro-schema-callbar-lite.php:10
+msgid "https://kelvarionworks.com/"
+msgstr ""
+
+#: includes/class-klslite-admin.php:38
+msgid "LocalPro Schema & Callbar Lite"
+msgstr ""
+
+#: includes/class-klslite-admin.php:39
+msgid "LocalPro Lite"
+msgstr ""
+
+#: includes/class-klslite-admin.php:58
+msgid "Settings"
+msgstr ""
+
+#: includes/class-klslite-admin.php:79
+msgid "Your business"
+msgstr ""
+
+#: includes/class-klslite-admin.php:80
+msgid "Call button"
+msgstr ""
+
+#: includes/class-klslite-admin.php:83
+msgid "Structured data"
+msgstr ""
+
+#: includes/class-klslite-admin.php:83
+msgid "Add LocalBusiness data to my pages. Turn this off if another plugin already does."
+msgstr ""
+
+#: includes/class-klslite-admin.php:84
+msgid "Business type"
+msgstr ""
+
+#: includes/class-klslite-admin.php:85
+msgid "Business name"
+msgstr ""
+
+#: includes/class-klslite-admin.php:85
+msgid "Leave empty to use the site title."
+msgstr ""
+
+#: includes/class-klslite-admin.php:86
+msgid "Phone number"
+msgstr ""
+
+#: includes/class-klslite-admin.php:86
+msgid "Also used by the call button."
+msgstr ""
+
+#: includes/class-klslite-admin.php:87
+msgid "Public email"
+msgstr ""
+
+#: includes/class-klslite-admin.php:88
+msgid "Street address"
+msgstr ""
+
+#: includes/class-klslite-admin.php:88
+msgid "Leave the address empty if customers do not visit you."
+msgstr ""
+
+#: includes/class-klslite-admin.php:89
+msgid "City"
+msgstr ""
+
+#: includes/class-klslite-admin.php:90
+msgid "State or region"
+msgstr ""
+
+#: includes/class-klslite-admin.php:91
+msgid "Postal code"
+msgstr ""
+
+#: includes/class-klslite-admin.php:92
+msgid "Country code"
+msgstr ""
+
+#: includes/class-klslite-admin.php:92
+msgid "Two letters, for example US or GB."
+msgstr ""
+
+#: includes/class-klslite-admin.php:93
+msgid "Website address"
+msgstr ""
+
+#: includes/class-klslite-admin.php:93
+msgid "Leave empty to use this site."
+msgstr ""
+
+#: includes/class-klslite-admin.php:94
+msgid "Logo or photo address"
+msgstr ""
+
+#: includes/class-klslite-admin.php:95
+msgid "Price range"
+msgstr ""
+
+#: includes/class-klslite-admin.php:96
+msgid "Show on phones"
+msgstr ""
+
+#: includes/class-klslite-admin.php:96
+msgid "Show a call button fixed to the bottom of the screen."
+msgstr ""
+
+#: includes/class-klslite-admin.php:97
+msgid "Button text"
+msgstr ""
+
+#: includes/class-klslite-admin.php:97
+msgid "Leave empty for \"Call now\"."
+msgstr ""
+
+#: includes/class-klslite-admin.php:141
+msgid "Not specified"
+msgstr ""
+
+#: includes/class-klslite-admin.php:174
+msgid "You do not have permission to open this page."
+msgstr ""
+
+#: includes/class-klslite-admin.php:181
+msgid "The Pro plugin is active, so this Lite plugin prints nothing on your site. You can deactivate Lite."
+msgstr ""
+
+#: includes/class-klslite-admin.php:184
+msgid "Nothing is added to your site until you enter a business name, phone number or address."
+msgstr ""
+
+#: includes/class-klslite-admin.php:194
+msgid "Need opening hours, service areas, a second button or your own colors? Those are in the paid Pro plugin."
+msgstr ""
+
+#: includes/class-klslite-admin.php:196
+msgid "About LocalPro Pro (opens kelvarionworks.com)"
+msgstr ""
+
+#: includes/class-klslite-front.php:161
+msgid "Call now"
+msgstr ""
+
+#: includes/class-klslite-front.php:164
+msgid "Call us"
+msgstr ""
+
+#: includes/class-klslite-settings.php:38
+msgid "General local business"
+msgstr ""
+
+#: includes/class-klslite-settings.php:39
+msgid "Heating and air conditioning"
+msgstr ""
+
+#: includes/class-klslite-settings.php:40
+msgid "Plumbing"
+msgstr ""
+
+#: includes/class-klslite-settings.php:41
+msgid "Roofing"
+msgstr ""
+
+#: includes/class-klslite-settings.php:42
+msgid "Electrical"
+msgstr ""
+
+#: includes/class-klslite-settings.php:43
+msgid "Painting"
+msgstr ""
+
+#: includes/class-klslite-settings.php:44
+msgid "General contractor or remodeling"
+msgstr ""
+
+#: includes/class-klslite-settings.php:45
+msgid "Landscaping, tree care or home services"
+msgstr ""
+
+#: includes/class-klslite-settings.php:46
+msgid "Locksmith"
+msgstr ""
+
+#: includes/class-klslite-settings.php:47
+msgid "Moving and storage"
+msgstr ""
+
+#: includes/class-klslite-settings.php:48
+msgid "Auto repair or detailing"
+msgstr ""
+
+#: includes/class-klslite-settings.php:49
+msgid "Cleaning or laundry"
+msgstr ""
+
+#: includes/class-klslite-settings.php:50
+msgid "Legal services"
+msgstr ""
+
+#: includes/class-klslite-settings.php:51
+msgid "Medical or dental practice"
+msgstr ""

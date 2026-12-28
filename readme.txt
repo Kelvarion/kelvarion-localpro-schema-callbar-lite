@@ -1,14 +1,14 @@
-=== Kelvarion LocalPro Schema & Callbar Lite ===
-Contributors: kelvarionworks
-Tags: local business, schema, json-ld, click to call, call button
+=== LocalPro Click-to-Call Bar & LocalBusiness Schema ===
+Contributors: kelvarion
+Tags: click to call, call button, local business, json-ld, structured data
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-LocalBusiness structured data and a tap-to-call button for phones, set up on one screen.
+A tap-to-call button for phones and LocalBusiness structured data for plumbers, roofers and other local businesses. No JavaScript.
 
 == Description ==
 
@@ -74,7 +74,15 @@ This plugin stops printing anything, so you never get two buttons or two sets of
 1. The call button on a phone.
 2. The settings screen.
 
+= Can I translate it? =
+
+Yes. All text is translation-ready (text domain `kelvarion-localpro-schema-callbar-lite`, template in `languages/`). Translations are contributed at translate.wordpress.org and WordPress downloads them for your language automatically. The plugin ships no translation of its own.
+
 == Changelog ==
+
+= 1.0.1 =
+* Clearer plugin title, tags and short description in the directory. No change to what the plugin does.
+* Translation-ready: every text is wrapped for translation, the block editor text is now picked up by translation tools, and a translation template (languages/kelvarion-localpro-schema-callbar-lite.pot) is included.
 
 = 1.0.0 =
 * First release.

@@ -1,4 +1,4 @@
-# LocalPro Schema and Click-to-Call Bar Lite
+# LocalPro Click-to-Call Bar & LocalBusiness Schema
 
 LocalBusiness structured data and a tap-to-call button for phones, set up on one screen.
 
@@ -8,8 +8,8 @@ A free WordPress plugin by [Kelvarion Works](https://kelvarionworks.com/plugins/
 
 ## Install
 
-1. Download `kelvarion-localpro-schema-callbar-lite-v1.0.0.zip` from this repository's **Releases** page.
-2. In WordPress, go to **Plugins → Add New → Upload Plugin**, choose that ZIP and click **Install Now**, then **Activate**.
+1. In WordPress, go to **Plugins → Add New**, search for "LocalPro Click-to-Call Bar" and install it from [WordPress.org](https://wordpress.org/plugins/kelvarion-localpro-schema-callbar-lite/). Or download `kelvarion-localpro-schema-callbar-lite-v1.0.1.zip` from this repository's **Releases** page: it is the same file.
+2. For the ZIP, go to **Plugins → Add New → Upload Plugin**, choose that ZIP and click **Install Now**, then **Activate**.
 
 Use the release ZIP, not GitHub's "Download ZIP" button: that archive has the wrong folder name and WordPress would install it as a different plugin.
 
@@ -72,6 +72,10 @@ This plugin stops printing anything, so you never get two buttons or two sets of
 
 ## Changelog
 
+### 1.0.1
+* Clearer plugin title, tags and short description in the directory. No change to what the plugin does.
+* Translation-ready: every text is wrapped for translation, the block editor text is now picked up by translation tools, and a translation template (languages/kelvarion-localpro-schema-callbar-lite.pot) is included.
+
 ### 1.0.0
 * First release.
 
@@ -83,7 +87,7 @@ First release.
 ## More
 
 * Other Kelvarion plugins and tools: <https://kelvarionworks.com/plugins/>
-* Questions and bug reports: open an issue here, or write to kelvariondev@gmail.com.
+* Questions and bug reports: open an issue here, or write to hello@kelvarionworks.com.
 
 ## License
 
