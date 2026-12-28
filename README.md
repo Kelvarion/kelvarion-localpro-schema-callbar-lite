@@ -6,12 +6,9 @@ A free WordPress plugin by [Kelvarion Works](https://kelvarionworks.com/plugins/
 
 > Read the code before you use it on a site that matters, as you would with any plugin.
 
-## Install
+## Known fault in version 1.0.1
 
-1. In WordPress, go to **Plugins → Add New**, search for "LocalPro Click-to-Call Bar" and install it from [WordPress.org](https://wordpress.org/plugins/kelvarion-localpro-schema-callbar-lite/). Or download `kelvarion-localpro-schema-callbar-lite-v1.0.1.zip` from this repository's **Releases** page: it is the same file.
-2. For the ZIP, go to **Plugins → Add New → Upload Plugin**, choose that ZIP and click **Install Now**, then **Activate**.
-
-Use the release ZIP, not GitHub's "Download ZIP" button: that archive has the wrong folder name and WordPress would install it as a different plugin.
+LocalPro Lite 1.0.1 has a known fault: a phone number typed with letters or with an extension (1-800-PLUMBER, 555-010-0199 ext 12) gives a call button that dials wrong digits. Until version 1.0.2: type the number in digits only, without the extension.
 
 Needs WordPress 6.0 or newer and PHP 7.4 or newer. The plugin makes no external requests and collects nothing.
 
